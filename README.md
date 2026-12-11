@@ -13,7 +13,7 @@
 
 1. Berapa revenue yang didapatkan selama tahun 2025?
 
-  ![Alternative Text]()
+  ![Gambar Seal 1]()
 
 2. Produk apa yang paling laris selama tahun 2025?
 
