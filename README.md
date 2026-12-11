@@ -13,7 +13,7 @@
 
 1. Berapa revenue yang didapatkan selama tahun 2025?
 
-![Gambar Seal](assets/GambarSeal.jpeg)
+![Gambar Seal](assets/Seal.jpeg)
   
 
 2. Produk apa yang paling laris selama tahun 2025?
