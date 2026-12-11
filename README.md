@@ -9,6 +9,10 @@
 
 - Data source: TheLook Ecommerce BigQuery
 
+## Query 
+
+- File query SQL: [Query](assets/MateriSesi5(5Desember2026).sql)
+
 ## Pertanyaan
 
 1. Berapa revenue yang didapatkan selama tahun 2025?
