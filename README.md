@@ -11,7 +11,7 @@
 
 ## Query 
 
-- File query SQL: [Query](assets/Materi_Sesi_5_(5_Desember_2026).sql)
+- File query SQL: [Query](assets/MateriSesi5(5Desember2026).sql)
 
 ## Pertanyaan
 
