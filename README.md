@@ -14,9 +14,13 @@
 1. Berapa revenue yang didapatkan selama tahun 2025?
 
 ![Gambar Seal](assets/Seal.jpeg)
-  
+
+  Revenue yang didapatkan perusahaan selama tahun 2025 adalah Rp 10 miliar.
 
 2. Produk apa yang paling laris selama tahun 2025?
 
 
 ## Key Takeaways
+
+Perusahaan mencetak revenue 10 miliar di tahun 2025
+2.
