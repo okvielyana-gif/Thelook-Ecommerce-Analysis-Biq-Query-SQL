@@ -22,5 +22,5 @@
 
 ## Key Takeaways
 
-Perusahaan mencetak revenue 10 miliar di tahun 2025
+1. Perusahaan mencetak revenue 10 miliar di tahun 2025
 2.
